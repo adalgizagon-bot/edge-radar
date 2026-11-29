@@ -8,8 +8,7 @@
     "status": "partial",
     "requests": 1,
     "warnings": [
-      "Cito 429: limit reached; stopping this run.",
-      "Major cs2-event-9304: CITO_RATE_LIMIT"
+      "Major cs2-event-9304: Cito API HTTP 403 at /cs2/events/cs2-event-9304/matches"
     ],
     "majorEvent": "cs2-event-9304"
   },
