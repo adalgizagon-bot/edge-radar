@@ -1,13 +1,13 @@
 {
   "version": "atlas-radar-unificado-v1",
-  "generatedAt": "2026-11-25T15:46:30.000Z",
+  "generatedAt": "2026-12-15T03:29:58.110Z",
   "dataStatus": {
-    "citoAt": "2026-11-22T15:13:39.579Z",
-    "majorAt": "2026-11-25T15:34:13.255Z",
-    "majorOddsAt": "2026-11-25T15:34:00.000Z",
+    "citoAt": "2026-12-15T03:29:58.110Z",
+    "majorAt": "2026-11-24T18:49:50.394Z",
+    "majorOddsAt": null,
     "formAt": "2026-11-22T15:13:39.579Z",
     "rankingsAt": "2026-11-22T15:13:39.579Z",
-    "dailySyncAt": "2026-11-24T18:49:50.394Z",
+    "dailySyncAt": "2026-12-15T03:29:58.110Z",
     "oddsType": "prints_manualmente_enviados",
     "automaticOdds": false,
     "dailyCitoUpdatesDependOnGitHubActions": true
@@ -22,6 +22,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-7187",
         "name": "Nexus"
@@ -90,8 +91,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400440",
@@ -102,6 +102,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12916",
         "name": "Betclic"
@@ -170,8 +171,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400523",
@@ -182,6 +182,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-13173",
         "name": "Phantom"
@@ -250,8 +251,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400441",
@@ -262,6 +262,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12267",
         "name": "UNiTY"
@@ -330,8 +331,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400442",
@@ -342,6 +342,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-13117",
         "name": "Inner Circle"
@@ -410,8 +411,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400524",
@@ -422,6 +422,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-10577",
         "name": "SINNERS"
@@ -490,8 +491,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400443",
@@ -502,6 +502,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-4411",
         "name": "Ninjas in Pyjamas"
@@ -570,8 +571,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400525",
@@ -582,6 +582,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-13996",
         "name": "BBL"
@@ -629,8 +630,7 @@
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
       "legacyMarketPrices": {
         "availableForAudit": true
-      },
-      "isMajorSeries": false
+      }
     },
     {
       "id": "cs2-match-2400444",
@@ -641,6 +641,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-9928",
         "name": "GamerLegion"
@@ -942,8 +943,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400445",
@@ -954,6 +954,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-7532",
         "name": "BIG"
@@ -1295,8 +1296,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400446",
@@ -1307,6 +1307,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-10333",
         "name": "Sangal"
@@ -1648,8 +1649,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400449",
@@ -1660,6 +1660,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-10333",
         "name": "Sangal"
@@ -1896,8 +1897,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400527",
@@ -1908,6 +1908,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-10577",
         "name": "SINNERS"
@@ -2144,8 +2145,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400529",
@@ -2156,6 +2156,7 @@
       "bestOf": null,
       "stage": null,
       "major": null,
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-13996",
         "name": "BBL"
@@ -2392,8 +2393,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400494",
@@ -2411,6 +2411,7 @@
         "limitation": "Projeção BO1 pré-veto apenas exploratória. Não há odds nem mapa confirmado; sem indicação de aposta.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-7175",
         "name": "HEROIC"
@@ -2556,8 +2557,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400495",
@@ -2575,6 +2575,7 @@
         "limitation": "Projeção BO1 pré-veto apenas exploratória. Não há odds nem mapa confirmado; sem indicação de aposta.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-9996",
         "name": "9z"
@@ -2709,8 +2710,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400496",
@@ -2728,6 +2728,7 @@
         "limitation": "Projeção BO1 pré-veto apenas exploratória. Não há odds nem mapa confirmado; sem indicação de aposta.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-4411",
         "name": "Ninjas in Pyjamas"
@@ -2873,8 +2874,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400497",
@@ -2892,6 +2892,7 @@
         "limitation": "Histórico recente por mapa indisponível para uma ou as duas equipes; ranking isolado não é previsão suficiente.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-8474",
         "name": "100 Thieves"
@@ -2939,8 +2940,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400498",
@@ -2958,6 +2958,7 @@
         "limitation": "Projeção BO1 pré-veto apenas exploratória. Não há odds nem mapa confirmado; sem indicação de aposta.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-5973",
         "name": "Liquid"
@@ -3092,8 +3093,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400499",
@@ -3111,6 +3111,7 @@
         "limitation": "Histórico recente por mapa indisponível para uma ou as duas equipes; ranking isolado não é previsão suficiente.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12467",
         "name": "PARIVISION"
@@ -3158,8 +3159,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400500",
@@ -3177,6 +3177,7 @@
         "limitation": "Histórico recente por mapa indisponível para uma ou as duas equipes; ranking isolado não é previsão suficiente.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-6667",
         "name": "FaZe"
@@ -3224,8 +3225,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400501",
@@ -3243,6 +3243,7 @@
         "limitation": "Histórico recente por mapa indisponível para uma ou as duas equipes; ranking isolado não é previsão suficiente.",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-11251",
         "name": "Eternal Fire"
@@ -3290,8 +3291,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400558",
@@ -3309,6 +3309,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-7175",
         "name": "HEROIC"
@@ -3356,8 +3357,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400557",
@@ -3375,6 +3375,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-4411",
         "name": "Ninjas in Pyjamas"
@@ -3422,8 +3423,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400560",
@@ -3441,6 +3441,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-9996",
         "name": "9z"
@@ -3488,8 +3489,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400559",
@@ -3507,6 +3507,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-8474",
         "name": "100 Thieves"
@@ -3554,8 +3555,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400562",
@@ -3573,6 +3573,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-11251",
         "name": "Eternal Fire"
@@ -3620,8 +3621,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400563",
@@ -3639,6 +3639,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-5973",
         "name": "Liquid"
@@ -3686,8 +3687,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400561",
@@ -3705,6 +3705,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12467",
         "name": "PARIVISION"
@@ -3752,8 +3753,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400564",
@@ -3771,6 +3771,7 @@
         "limitation": "No pregame model",
         "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-6667",
         "name": "FaZe"
@@ -3818,8 +3819,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400565",
@@ -3835,8 +3835,9 @@
         "vetoConfirmed": false,
         "modelStatus": "not_modeled",
         "limitation": "No pregame model",
-        "noOdds": false
+        "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-7175",
         "name": "HEROIC"
@@ -3847,41 +3848,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "map_winner_bo1"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "HEROIC vence o mapa BO1",
-          "odd": 1.58,
-          "impliedNoVig": 0.5927835051546392,
-          "impliedRaw": 0.6329113924050632,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0676940011007154,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "M80 vence o mapa BO1",
-          "odd": 2.3,
-          "impliedNoVig": 0.4072164948453609,
-          "impliedRaw": 0.4347826086956522,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0676940011007154,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -3913,8 +3881,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400566",
@@ -3930,8 +3897,9 @@
         "vetoConfirmed": false,
         "modelStatus": "not_modeled",
         "limitation": "No pregame model",
-        "noOdds": false
+        "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-11251",
         "name": "Eternal Fire"
@@ -3942,41 +3910,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "map_winner_bo1"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Eternal Fire vence o mapa BO1",
-          "odd": 2.25,
-          "impliedNoVig": 0.4186046511627907,
-          "impliedRaw": 0.4444444444444444,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0617283950617282,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "100 Thieves vence o mapa BO1",
-          "odd": 1.62,
-          "impliedNoVig": 0.5813953488372093,
-          "impliedRaw": 0.6172839506172839,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0617283950617282,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4008,8 +3943,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400567",
@@ -4025,8 +3959,9 @@
         "vetoConfirmed": false,
         "modelStatus": "not_modeled",
         "limitation": "No pregame model",
-        "noOdds": false
+        "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12467",
         "name": "PARIVISION"
@@ -4037,41 +3972,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "map_winner_bo1"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "PARIVISION vence o mapa BO1",
-          "odd": 1.68,
-          "impliedNoVig": 0.5613577023498694,
-          "impliedRaw": 0.5952380952380952,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0603543743078627,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "FaZe vence o mapa BO1",
-          "odd": 2.15,
-          "impliedNoVig": 0.4386422976501305,
-          "impliedRaw": 0.46511627906976744,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0603543743078627,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4103,8 +4005,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400568",
@@ -4120,8 +4021,9 @@
         "vetoConfirmed": false,
         "modelStatus": "not_modeled",
         "limitation": "No pregame model",
-        "noOdds": false
+        "noOdds": true
       },
+      "isMajorSeries": false,
       "teamA": {
         "id": "cs2-team-12257",
         "name": "Wildcard"
@@ -4132,41 +4034,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "map_winner_bo1"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Wildcard vence o mapa BO1",
-          "odd": 1.76,
-          "impliedNoVig": 0.5319148936170213,
-          "impliedRaw": 0.5681818181818182,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0681818181818183,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Lynn Vision vence o mapa BO1",
-          "odd": 2,
-          "impliedNoVig": 0.4680851063829787,
-          "impliedRaw": 0.5,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0681818181818183,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4198,8 +4067,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": false
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400569",
@@ -4210,6 +4078,7 @@
       "bestOf": 3,
       "stage": "Swiss round 3",
       "major": null,
+      "isMajorSeries": true,
       "teamA": {
         "id": "cs2-team-9455",
         "name": "Imperial"
@@ -4220,43 +4089,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Imperial vence a série BO3",
-          "odd": 1.9,
-          "impliedNoVig": 0.49468085106382986,
-          "impliedRaw": 0.5263157894736842,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0639501980758346,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "FlyQuest vence a série BO3",
-          "odd": 1.86,
-          "impliedNoVig": 0.5053191489361702,
-          "impliedRaw": 0.5376344086021505,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0639501980758346,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4286,8 +4120,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400570",
@@ -4298,6 +4131,7 @@
       "bestOf": 3,
       "stage": "Swiss round 3",
       "major": null,
+      "isMajorSeries": true,
       "teamA": {
         "id": "cs2-team-9996",
         "name": "9z"
@@ -4308,43 +4142,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "9z vence a série BO3",
-          "odd": 1.74,
-          "impliedNoVig": 0.5408970976253298,
-          "impliedRaw": 0.5747126436781609,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0625175217269414,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "DENDELE vence a série BO3",
-          "odd": 2.05,
-          "impliedNoVig": 0.4591029023746703,
-          "impliedRaw": 0.48780487804878053,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0625175217269414,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4374,8 +4173,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400571",
@@ -4386,6 +4184,7 @@
       "bestOf": 3,
       "stage": "Swiss round 3",
       "major": null,
+      "isMajorSeries": true,
       "teamA": {
         "id": "cs2-team-4411",
         "name": "Ninjas in Pyjamas"
@@ -4396,43 +4195,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / print enviado",
-        "capturedAt": "2026-11-25T01:21:45.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Ninjas in Pyjamas vence a série BO3",
-          "odd": 2.05,
-          "impliedNoVig": 0.4591029023746703,
-          "impliedRaw": 0.48780487804878053,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0625175217269414,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Liquid vence a série BO3",
-          "odd": 1.74,
-          "impliedNoVig": 0.5408970976253298,
-          "impliedRaw": 0.5747126436781609,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0625175217269414,
-          "source": "br365_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4462,8 +4226,7 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
+      "legacyMarketPrices": null
     },
     {
       "id": "cs2-match-2400572",
@@ -4474,6 +4237,7 @@
       "bestOf": 3,
       "stage": "Swiss round 3",
       "major": null,
+      "isMajorSeries": true,
       "teamA": {
         "id": "cs2-team-12878",
         "name": "BC.Game"
@@ -4484,44 +4248,8 @@
       },
       "result": null,
       "model": null,
-      "quotes": {
-        "source": "BR365 / preços informados pelo usuário por mensagem, não visíveis no print",
-        "capturedAt": "2026-11-25T01:26:49.000Z",
-        "eventId": "cs2-event-9303",
-        "live": false,
-        "settlementScope": "series_winner_bo3",
-        "captureMethod": "user_text"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "BC.Game vence a série BO3",
-          "odd": 1.11,
-          "impliedNoVig": 0.8294930875576038,
-          "impliedRaw": 0.9009009009009008,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.086086086086086,
-          "source": "br365_user_text",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Chinggis Warriors vence a série BO3",
-          "odd": 5.4,
-          "impliedNoVig": 0.17050691244239632,
-          "impliedRaw": 0.18518518518518517,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.086086086086086,
-          "source": "br365_user_text",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
+      "quotes": null,
+      "markets": [],
       "unmodeledRoundHandicaps": [],
       "pricingConsistency": [],
       "form": {
@@ -4551,539 +4279,15 @@
         }
       },
       "comparisonNote": "Probabilidades experimentais não calibradas; odds de prints não são preços atuais.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400574",
-      "startTime": "2026-11-26T06:00:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-7175",
-        "name": "HEROIC"
-      },
-      "teamB": {
-        "id": "cs2-team-6667",
-        "name": "FaZe"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "HEROIC vence a série BO3",
-          "odd": 1.84,
-          "impliedNoVig": 0.5170603674540682,
-          "impliedRaw": 0.5434782608695652,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0510924740675347,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "FaZe vence a série BO3",
-          "odd": 1.97,
-          "impliedNoVig": 0.48293963254593175,
-          "impliedRaw": 0.5076142131979695,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0510924740675347,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 23,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 19,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400573",
-      "startTime": "2026-11-26T06:00:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-12376",
-        "name": "M80"
-      },
-      "teamB": {
-        "id": "cs2-team-11251",
-        "name": "Eternal Fire"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "M80 vence a série BO3",
-          "odd": 2.02,
-          "impliedNoVig": 0.4712041884816754,
-          "impliedRaw": 0.49504950495049505,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0506050605060506,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Eternal Fire vence a série BO3",
-          "odd": 1.8,
-          "impliedNoVig": 0.5287958115183247,
-          "impliedRaw": 0.5555555555555556,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0506050605060506,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 24,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 22,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400575",
-      "startTime": "2026-11-26T08:30:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-8840",
-        "name": "Lynn Vision"
-      },
-      "teamB": {
-        "id": "cs2-team-12467",
-        "name": "PARIVISION"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Lynn Vision vence a série BO3",
-          "odd": 4,
-          "impliedNoVig": 0.23664122137404575,
-          "impliedRaw": 0.25,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.056451612903226,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "PARIVISION vence a série BO3",
-          "odd": 1.24,
-          "impliedNoVig": 0.7633587786259541,
-          "impliedRaw": 0.8064516129032259,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.056451612903226,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 44,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 13,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400576",
-      "startTime": "2026-11-26T08:30:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-8474",
-        "name": "100 Thieves"
-      },
-      "teamB": {
-        "id": "cs2-team-9996",
-        "name": "9z"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "100 Thieves vence a série BO3",
-          "odd": 1.66,
-          "impliedNoVig": 0.5721649484536083,
-          "impliedRaw": 0.6024096385542169,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0528600890046673,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "9z vence a série BO3",
-          "odd": 2.22,
-          "impliedNoVig": 0.42783505154639173,
-          "impliedRaw": 0.4504504504504504,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0528600890046673,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 29,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 21,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400577",
-      "startTime": "2026-11-26T11:00:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-9455",
-        "name": "Imperial"
-      },
-      "teamB": {
-        "id": "cs2-team-5973",
-        "name": "Liquid"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Imperial vence a série BO3",
-          "odd": 2.72,
-          "impliedNoVig": 0.3492822966507177,
-          "impliedRaw": 0.3676470588235294,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0525785656728444,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Liquid vence a série BO3",
-          "odd": 1.46,
-          "impliedNoVig": 0.6507177033492824,
-          "impliedRaw": 0.684931506849315,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0525785656728444,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 48,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 16,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
-    },
-    {
-      "id": "cs2-match-2400578",
-      "startTime": "2026-11-26T11:00:00Z",
-      "event": "PGL Major Singapore 2026 Stage 1",
-      "eventId": "cs2-event-9303",
-      "status": "scheduled",
-      "bestOf": 3,
-      "stage": "Swiss round 4",
-      "major": null,
-      "teamA": {
-        "id": "cs2-team-12257",
-        "name": "Wildcard"
-      },
-      "teamB": {
-        "id": "cs2-team-12646",
-        "name": "Chinggis Warriors"
-      },
-      "result": null,
-      "model": null,
-      "quotes": {
-        "source": "Betaro / captura enviada pelo usuário 25/11/2026 12:34 BRT",
-        "capturedAt": "2026-11-25T15:34:00.000Z",
-        "live": false,
-        "settlementScope": "series_winner_bo3"
-      },
-      "markets": [
-        {
-          "key": "aWin",
-          "family": "winner",
-          "label": "Wildcard vence a série BO3",
-          "odd": 1.37,
-          "impliedNoVig": 0.6935123042505593,
-          "impliedRaw": 0.7299270072992701,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0525076524605603,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        },
-        {
-          "key": "bWin",
-          "family": "winner",
-          "label": "Chinggis Warriors vence a série BO3",
-          "odd": 3.1,
-          "impliedNoVig": 0.30648769574944074,
-          "impliedRaw": 0.3225806451612903,
-          "v1P": null,
-          "v2P": null,
-          "marketOverround": 1.0525076524605603,
-          "source": "betaro_user_screenshot",
-          "status": "research_only_unvalidated",
-          "settlementScope": "series_winner_bo3"
-        }
-      ],
-      "unmodeledRoundHandicaps": [],
-      "pricingConsistency": [],
-      "form": {
-        "a": {
-          "rank": 42,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        },
-        "b": {
-          "rank": 59,
-          "maps90": null,
-          "form": {
-            "n": 0,
-            "wins": 0,
-            "losses": 0,
-            "vsTop50": 0,
-            "winsVsTop50": 0
-          },
-          "asOf": "2026-11-22T00:00:00.000Z"
-        }
-      },
-      "comparisonNote": "Cenários pré-veto salvos separadamente; modelo dinâmico da plataforma exige amostra por mapa. Odds capturadas, não ao vivo.",
-      "legacyMarketPrices": null,
-      "isMajorSeries": true
+      "legacyMarketPrices": null
     }
   ],
   "rules": {
-    "upcomingOnly": "Display scheduled or upcoming games from five hours after kickoff grace window; selections limited to pre-kickoff",
+    "upcomingOnly": "filter at render time using game.startTime > Date.now(); never show expired fixtures on radar",
     "history": "completed results and past matches only, separate from the radar",
     "noPrice": "show awaiting odds, never fabricate",
     "oneMarketPerMatch": true,
-    "warnings": "model uncalibrated; price photographed; not an automated bet or recommendation",
-    "rankSource": "Cito world rankings captured 2026-11-22; for historical pre-match prior; NO odds used to create probabilities"
+    "warnings": "model uncalibrated; price photographed; not an automated bet or recommendation"
   },
   "archive": {
     "count": 30

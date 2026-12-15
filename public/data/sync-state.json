@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T18:49:50.394Z",
+  "updatedAt": "2026-12-15T03:29:58.110Z",
   "teamCursor": 6,
   "rosterCursor": 0,
   "matchCursor": 0,
@@ -8,9 +8,8 @@
     "status": "partial",
     "requests": 1,
     "warnings": [
-      "Major cs2-event-8302: Cito API HTTP 403 at /cs2/events/cs2-event-8302/matches"
-    ],
-    "majorEvent": "cs2-event-8302"
+      "upcoming: Cito API HTTP 403 at /cs2/matches/upcoming"
+    ]
   },
   "instructions": "A automação será ativada quando o segredo CITO_API_KEY estiver configurado no GitHub Actions.",
   "opponentCursor": 5,
