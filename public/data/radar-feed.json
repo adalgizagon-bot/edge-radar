@@ -1,13 +1,13 @@
 {
   "version": "atlas-radar-unificado-v1",
-  "generatedAt": "2026-12-22T14:55:48.944Z",
+  "generatedAt": "2026-12-23T14:48:23.478Z",
   "dataStatus": {
-    "citoAt": "2026-12-22T14:55:48.944Z",
+    "citoAt": "2026-12-23T14:48:23.478Z",
     "majorAt": "2026-11-24T18:49:50.394Z",
     "majorOddsAt": null,
     "formAt": "2026-11-22T15:13:39.579Z",
     "rankingsAt": "2026-11-22T15:13:39.579Z",
-    "dailySyncAt": "2026-12-22T14:55:48.944Z",
+    "dailySyncAt": "2026-12-23T14:48:23.478Z",
     "oddsType": "prints_manualmente_enviados",
     "automaticOdds": false,
     "dailyCitoUpdatesDependOnGitHubActions": true
